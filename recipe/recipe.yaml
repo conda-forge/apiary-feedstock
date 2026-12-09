@@ -1,5 +1,5 @@
 context:
-  version: "1.5.0"
+  version: "1.6.0"
   # LLVM/Clang major apiary's libTooling code is built against. apiary is a leaf
   # *tool* - consumers run it, they do not link its LLVM - so it may pin its own
   # toolchain independent of the rest of an environment.
@@ -11,10 +11,10 @@ recipe:
 
 source:
   url: https://github.com/Einsums/Apiary/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: fde3562a9d336d878dd03dca909e1c579ed6d5a22b7f0d48097afcf83a5bb333
+  sha256: 1e2cfac1c9662f944c289a479ebc2f35134d6920bd52922c65512e28fb20fb32
 
 build:
-  number: 2
+  number: 0
 
 # Apiary installs as two CMake components, and each output installs one:
 #   apiary-annotations - ApiaryAnnotations: the APIARY_* header, the
