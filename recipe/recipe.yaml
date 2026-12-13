@@ -1,5 +1,5 @@
 context:
-  version: "1.6.0"
+  version: "2.0.0"
   # LLVM/Clang major apiary's libTooling code is built against. apiary is a leaf
   # *tool* - consumers run it, they do not link its LLVM - so it may pin its own
   # toolchain independent of the rest of an environment.
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://github.com/Einsums/Apiary/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1e2cfac1c9662f944c289a479ebc2f35134d6920bd52922c65512e28fb20fb32
+  sha256: f83190d9926964d4509b5e46b39b4a346dccc7a69da7f53e73130033d0bcf26f
 
 build:
   number: 0
