@@ -4,7 +4,7 @@
 cmake_minimum_required(VERSION 3.20)
 project(find_apiary LANGUAGES NONE)
 
-find_package(Apiary 1.4.0 REQUIRED CONFIG COMPONENTS annotations)
+find_package(Apiary 2.0.0 REQUIRED CONFIG COMPONENTS annotations)
 if(NOT TARGET apiary::annotations)
     message(FATAL_ERROR "find_package(Apiary) gave no apiary::annotations")
 endif()
@@ -26,7 +26,7 @@ if(NOT EXISTS "${_incs}/apiary/Python.hpp")
 endif()
 
 if(EXPECT_TOOL)
-    find_package(Apiary 1.4.0 REQUIRED CONFIG COMPONENTS tool)
+    find_package(Apiary 2.0.0 REQUIRED CONFIG COMPONENTS tool)
     if(NOT TARGET apiary::apiary OR NOT COMMAND apiary_add_bindings)
         message(FATAL_ERROR "the tool component lacks apiary::apiary or the helpers")
     endif()
